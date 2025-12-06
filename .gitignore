@@ -1,0 +1,11 @@
+/gnn tries/
+/model_saves/
+/models_saves/
+/visualizations/
+/votingGNN/
+/other_models/
+/hpt_experiments/
+/mesh_simplification/
+/.idea/
+__pycache__/
+

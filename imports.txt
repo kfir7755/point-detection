@@ -1,0 +1,7 @@
+python 3.12.10
+
+pip install numpy scipy pandas matplotlib seaborn
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126   
+pip install torch-scatter torch-sparse torch-cluster torch-spline-conv torch-geometric -f https://data.pyg.org/whl/torch-2.8.0+cu126.html
+pip install tqdm trimesh vedo numpy-stl scikit-learn SimpleITK
+pip install pyfqmr fast-simplification
